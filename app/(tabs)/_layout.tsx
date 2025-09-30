@@ -23,6 +23,13 @@ export default function TabLayout() {
                     tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
                 }}
             />
+            <Tabs.Screen
+                name="hearing-game"
+                options={{
+                    title: 'Hearing',
+                    tabBarIcon: ({ color }) => <IconSymbol size={28} name="house.fill" color={color} />,
+                }}
+            />
         </Tabs>
     );
 }
